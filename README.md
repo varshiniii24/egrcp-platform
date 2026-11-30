@@ -78,7 +78,7 @@ audits, approvals, and reporting — similar to SAP, Salesforce, and ServiceNow.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/egrcp-platform.git
+git clone https://github.com/varshiniii24/egrcp-platform.git
 
 # Navigate to project
 cd egrcp-platform
