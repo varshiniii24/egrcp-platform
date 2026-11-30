@@ -3,7 +3,7 @@
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![React](https://img.shields.io/badge/React-19-61DAFB)
 ![Redux](https://img.shields.io/badge/Redux_Toolkit-2.0-764ABC)
-![MUI](https://img.shields.io/badge/Material_UI-6.0-007FFF)
+![MUI](https://img.shields.io/badge/Material_UI-9.0-007FFF)
 ![Tests](https://img.shields.io/badge/tests-35_passing-green)
 ![Coverage](https://img.shields.io/badge/coverage-74%25-yellow)
 
@@ -33,16 +33,16 @@ audits, approvals, and reporting — similar to SAP, Salesforce, and ServiceNow.
 
 | Technology | Version | Purpose |
 |---|---|---|
-| React | 19 | UI Framework |
-| Vite | 6.0 | Build Tool |
-| Redux Toolkit | 2.0 | State Management |
+| React | 19.2 | UI Framework |
+| Vite | 8.0 | Build Tool |
+| Redux Toolkit | 2.12 | State Management |
 | React Router DOM | 7.0 | Client-side Routing |
-| Material UI | 6.0 | UI Component Library |
+| Material UI | 9.1 | UI Component Library |
 | Axios | 1.0 | HTTP Client |
 | React Hook Form | 7.0 | Form Management |
 | Yup | 1.0 | Form Validation |
 | Recharts | 2.0 | Data Visualization |
-| Jest | 29 | Unit Testing |
+| Jest | 30.4 | Unit Testing |
 | React Testing Library | 16 | Component Testing |
 
 ---
@@ -132,7 +132,7 @@ npm test
 
 ## 🎨 UI/UX Design
 
-- **Design System**: Material UI v6
+- **Design System**: Material UI v9
 - **Color Palette**: Navy (#0A2540) + Salesforce Blue (#0070E0)
 - **Typography**: Inter / Segoe UI
 - **Pattern**: Enterprise SaaS (SAP / Salesforce / ServiceNow)
