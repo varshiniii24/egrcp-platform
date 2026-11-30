@@ -167,7 +167,7 @@ vercel --prod
 
 - **Name**: Amrutha Varshini M S
 - **Course**: React Enterprise Development
-- **Institution**: Your College Name
+- **Institution**: Vidyavardhaka College Of Engineering 
 - **Year**: 2025-26
 - **Email**: amruthavarshini2404@gmail.com
 - **GitHub**: https://github.com/varshiniii24
